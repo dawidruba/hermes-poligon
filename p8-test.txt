@@ -1,0 +1,1 @@
+P8 test (SDD-061): plik syntetyczny z sandboxa, token GitHub App z hermes-sandbox-prepare.
